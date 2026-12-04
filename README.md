@@ -1,4 +1,4 @@
-# Your Kitchen  ·  Version 1.07.1
+# Your Kitchen  ·  Version 2.05.10
 
 A free local food-delivery app for a village or small town. Four roles in one app: **customer, kitchen, rider, admin**.
 Built with plain HTML, CSS and JavaScript (no build step) and **Supabase** (database, login, live updates, file storage). Everything runs on free plans.
