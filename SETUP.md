@@ -1,4 +1,4 @@
-# Your Kitchen V1.07 – Setup guide
+# Your Kitchen V2.05.10 – Setup guide
 
 Free stack: Supabase (database, login, storage) + any static host (or just `localhost`).
 
