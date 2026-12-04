@@ -15,7 +15,7 @@
     return o;
   };
   // === LANGUAGES: one list. Add a row = new language, delete a row = remove it. [code, full name, short label] ===
-  YK.VERSION = '2.50.0';
+  YK.VERSION = '2.05.10';
   YK.LANGS = [['en', 'English', 'En'], ['hi', 'हिन्दी', 'हि'], ['bn', 'বাংলা', 'বা']];
   YK.nextLang = () => { const i = YK.LANGS.findIndex((l) => l[0] === YK.lang); return YK.LANGS[(i + 1) % YK.LANGS.length]; };
   if (!YK.LANGS.some((l) => l[0] === YK.lang)) YK.lang = 'en';
