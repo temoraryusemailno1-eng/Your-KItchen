@@ -1,0 +1,11 @@
+{
+  "name": "Your Kitchen",
+  "short_name": "Your Kitchen",
+  "description": "Local food delivery",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff8f1",
+  "theme_color": "#d9500a",
+  "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

@@ -1,0 +1,28 @@
+/* Kitchen + Rider apps (shared). Big touch targets, transform/opacity animation only. */
+.kctl{padding:12px 14px}
+.dl{padding:2px 0;font-size:16px}
+.note{background:var(--gold-soft);color:var(--gold-ink);border-radius:var(--r-sm);padding:9px 12px;font-size:13.5px}
+.stars{color:var(--gold);letter-spacing:1px;font-size:16px}
+.chip .pill{margin-left:6px;vertical-align:middle}
+.btn.lg{min-height:48px}
+
+/* menu rows */
+.grp-h{font-family:var(--head);font-size:17px;font-weight:700;padding:2px 0 8px}
+.dish{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+.grp-h + .dish{border-top:0}
+.thumb{width:64px;height:64px;flex:none;border-radius:14px;overflow:hidden;background:var(--soft)}
+.thumb.big{width:72px;height:72px}
+.stock{margin-top:4px}
+.dish .rate{margin-left:4px}
+
+/* rider */
+.gate{text-align:center;padding:28px 18px}.bigemoji{font-size:54px}
+.agree{max-height:210px;overflow:auto;white-space:pre-wrap;font-size:14px;line-height:1.55;background:var(--bg);border-radius:var(--r-sm);padding:12px;border:1px solid var(--line)}
+.chk{width:26px;height:26px;accent-color:var(--brand);flex:none}
+.detail{background:var(--bg);border-radius:var(--r-sm);padding:12px}
+.detail .btn{min-height:46px}
+.cashbig{font-family:var(--head);font-size:40px;font-weight:800;color:var(--brand);line-height:1.1}
+.otpbox{text-align:center;font-family:var(--head);font-size:28px;letter-spacing:.3em;padding:10px 0 10px .3em}
+.live{display:flex;align-items:center;gap:8px;background:var(--infobg);color:var(--info);font-weight:700;border-radius:var(--r-sm);padding:9px 12px;margin-bottom:12px;animation:enter .3s var(--ease)}
+.live .dot{width:10px;height:10px;border-radius:50%;background:var(--info);animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.6);opacity:.35}}

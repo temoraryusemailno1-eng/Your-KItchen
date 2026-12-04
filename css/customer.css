@@ -1,0 +1,117 @@
+/* Your Kitchen — customer app styles (mobile-first; motion = transform/opacity only) */
+
+/* ---------- Home header ---------- */
+.hm-top{display:flex;flex-direction:column;gap:2px;margin:2px 0 10px}
+.addr-chip{display:inline-flex;align-items:center;gap:6px;max-width:100%;padding:6px 12px 6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;align-self:flex-start;transition:transform .15s var(--ease),box-shadow .2s}
+.addr-chip:active{transform:scale(.97)}
+.addr-chip .chip-t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:62vw}
+.addr-chip .caret{color:var(--muted);font-size:12px}
+
+.hm-srch{display:flex;flex-direction:column;gap:10px;margin-bottom:12px}
+.srch{display:flex;align-items:center;gap:8px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:0 12px;box-shadow:var(--shadow);transition:border-color .2s}
+.srch:focus-within{border-color:var(--brand)}
+.srch input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;padding:12px 0}
+
+/* veg / non-veg segmented control */
+.vegseg{position:relative;display:grid;grid-template-columns:repeat(3,1fr);background:var(--soft);border-radius:12px;padding:4px}
+.vegseg i{position:absolute;top:4px;bottom:4px;left:4px;width:calc((100% - 8px)/3);background:var(--card);border-radius:9px;box-shadow:var(--shadow);transition:transform .28s var(--ease)}
+.vegseg[data-idx="1"] i{transform:translateX(100%)}
+.vegseg[data-idx="2"] i{transform:translateX(200%)}
+.vegseg button{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;background:transparent;color:var(--muted);font:inherit;font-weight:700;padding:8px 4px;cursor:pointer;transition:color .2s}
+.vegseg button.on{color:var(--ink)}
+
+/* birthday */
+.bday{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:var(--r);margin-bottom:12px;background:linear-gradient(135deg,var(--gold-soft),var(--card));border:1px solid var(--gold);color:var(--ink)}
+.bday-i{font-size:34px;line-height:1}
+
+/* ---------- Categories ---------- */
+.cats{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 10px;margin:0 -2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.cats::-webkit-scrollbar{display:none}
+.catc{flex:none;display:flex;flex-direction:column;align-items:center;gap:4px;width:66px;border:0;background:transparent;color:var(--muted);font:inherit;font-size:12px;font-weight:600;cursor:pointer}
+.catc .cc-i{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--card);border:1.5px solid var(--line);font-size:26px;box-shadow:var(--shadow);transition:transform .2s var(--ease),border-color .2s}
+.catc:active .cc-i{transform:scale(.94)}
+.catc .cc-n{max-width:66px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.catc.on{color:var(--brand)}
+.catc.on .cc-i{border-color:var(--brand);background:var(--brand-soft)}
+
+/* ---------- Offers ---------- */
+.sec-mini{font:700 16px var(--head);margin:14px 0 8px}
+.offc{flex:none;display:flex;align-items:center;gap:10px;min-width:190px;max-width:260px;text-align:left;padding:10px 14px;border-radius:14px;border:1px dashed var(--gold);background:var(--gold-soft);color:var(--gold-ink);font:inherit;cursor:pointer;transition:transform .15s var(--ease)}
+.offc:active{transform:scale(.97)}
+.offc.rest{border:1px solid var(--line);background:var(--brand-soft);color:var(--ink)}
+.offc .of-i{font-size:22px}
+.offc b{display:block;font-size:14px}
+.offc small{display:block;color:var(--muted);font-size:12px}
+
+/* ---------- Kitchen cards ---------- */
+.kc{margin-bottom:14px}
+.kc-in{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);cursor:pointer;transition:transform .2s var(--ease)}
+.kc-in:active{transform:scale(.985)}
+.kc-img{position:relative;height:150px;background:var(--soft);overflow:hidden}
+.kc-img .photo,.kc-img .ph{width:100%;height:100%}
+.kc-img .ph span{font-size:3.2em}
+.ribbon{position:absolute;left:0;bottom:12px;background:var(--brand);color:var(--brand-ink);font-weight:800;font-size:12.5px;padding:4px 12px 4px 10px;border-radius:0 999px 999px 0;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.kc-in.closed .kc-img .photo,.kc-in.closed .kc-img .ph{filter:grayscale(1);opacity:.7}
+.kc-closed{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:2px;background:rgba(10,20,14,.45);color:#fff}
+.kc-closed small{opacity:.85}
+.kc-b{padding:10px 14px 12px}
+.kc-n{font:700 17px var(--head);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ---------- Kitchen page ---------- */
+.backbtn{border:0;background:transparent;color:var(--brand);font:inherit;font-weight:700;padding:6px 0 10px;cursor:pointer}
+.kh{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);margin-bottom:12px}
+.kh-img{height:140px;background:var(--soft);overflow:hidden}
+.kh-img .photo,.kh-img .ph{width:100%;height:100%}
+.kh-b{padding:12px 14px}
+.kh-b h2{margin:0;font:700 20px var(--head)}
+
+/* ---------- Dish rows ---------- */
+.dish{display:flex;gap:12px;justify-content:space-between;padding:12px 14px;margin-bottom:10px}
+.dish-t{flex:1;min-width:0}
+.dn{font-weight:700;margin-top:4px}
+.dp{margin-top:2px}
+.dp .off{color:var(--ok);font-weight:800;font-size:12.5px}
+.dd{font-size:12.5px;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.dish-i{flex:none;width:108px;display:flex;flex-direction:column;align-items:center}
+.dimg{width:108px;height:96px;border-radius:14px;overflow:hidden;background:var(--soft)}
+.dimg .photo,.dimg .ph{width:100%;height:100%}
+.dact{margin-top:-14px;position:relative;min-height:34px;display:flex;justify-content:center}
+.dish[data-state=dim] .dimg,.dish.dim .dimg,.dish[data-state=dim] .dn,.dish.dim .dn{opacity:.55}
+.dish[data-state=dim] .dimg .photo,.dish.dim .dimg .photo{filter:grayscale(1)}
+
+/* ---------- Cart bar ---------- */
+.cartbar{position:fixed;left:12px;right:12px;bottom:calc(68px + env(safe-area-inset-bottom));z-index:25;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 18px;border-radius:16px;background:var(--brand);color:var(--brand-ink);font-weight:800;box-shadow:0 10px 28px rgba(217,80,10,.35);cursor:pointer;transition:transform .25s var(--ease),opacity .25s}
+.cartbar[hidden]{display:flex;transform:translateY(140%);opacity:0;pointer-events:none}
+.cartbar:active{transform:scale(.98)}
+@media (min-width:760px){
+  .cartbar{left:50%;right:auto;width:min(560px,calc(100vw - 150px));bottom:20px;margin-left:46px;translate:-50% 0}
+}
+
+/* ---------- Cart / bill ---------- */
+.cl .item{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.cl .item:last-child{border-bottom:0}
+.cl .nm{flex:1;min-width:0;font-weight:600}
+.cl .lt{min-width:62px;text-align:right;font-weight:700}
+.saving{display:flex;justify-content:space-between;gap:10px;padding:6px 10px;margin:4px 0;border-radius:10px;background:var(--okbg);color:var(--ok);font-weight:700;font-size:13.5px}
+.bill .row{display:flex;justify-content:space-between;gap:10px;padding:4px 0}
+.bill .tot{border-top:1px dashed var(--line);margin-top:6px;padding-top:8px;font-weight:800;font-size:17px}
+
+/* ---------- Orders ---------- */
+.riderbox{display:flex;align-items:center;gap:10px;padding:10px 12px;margin-top:10px;border-radius:14px;background:var(--soft)}
+.riderbox .ri{font-size:26px}
+.rateprompt{display:flex;align-items:center;gap:10px;padding:12px;margin-top:10px;border-radius:14px;background:var(--gold-soft);color:var(--gold-ink);border:1px solid var(--gold)}
+.cpl{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--soft);font-size:13.5px}
+.cpl .reply{margin-top:6px;padding:8px 10px;border-left:3px solid var(--brand);background:var(--card);border-radius:0 10px 10px 0}
+.rvi{display:flex;align-items:center;gap:8px;padding:6px 0}
+.stars-sm{color:var(--gold);letter-spacing:1px;font-size:14px}
+
+/* live map */
+.mapcard{padding:12px}
+.mapcard[hidden]{display:none}
+#c-map-box{height:220px;margin-top:10px;border-radius:14px;overflow:hidden;background:var(--soft);position:relative;z-index:0}
+.mk{background:transparent!important;border:0!important;display:grid;place-items:center;font-size:26px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.35))}
+
+/* ---------- Account / addresses ---------- */
+.addr-row{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
+.addr-row:last-child{border-bottom:0}
+.col-btn{display:flex;flex-direction:column;gap:6px;flex:none}

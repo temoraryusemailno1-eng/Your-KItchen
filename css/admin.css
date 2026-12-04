@@ -1,0 +1,23 @@
+/* Your Kitchen V2 - admin extras (base design lives in app.css) */
+.locked{background:var(--warnbg);color:var(--warn);border-radius:var(--r);padding:12px 14px;font-size:13.5px;margin:8px 0}
+.kycimg{min-height:150px;display:flex;align-items:center;justify-content:center;background:var(--soft);border-radius:12px;overflow:hidden}
+.kycimg img{width:100%;height:auto;display:block;max-height:340px;object-fit:contain}
+.au{padding:10px 12px;border-bottom:1px solid var(--line);font-size:13.5px}.au.hot{border-left:3px solid var(--warn);background:var(--warnbg)}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}.tscroll table{min-width:520px}
+.heat-wrap{overflow-x:auto;padding-bottom:4px}
+.heat{display:grid;grid-template-columns:34px repeat(24,minmax(11px,1fr));gap:2px;min-width:420px;font-size:10px;color:var(--muted);align-items:center}
+.heat em{font-style:normal;text-align:center}
+.heat i{display:block;aspect-ratio:1;border-radius:3px;background:rgba(217,80,10,calc(.08 + var(--a)*.92))}
+.vegdot{display:inline-block;width:12px;height:12px;border:1.5px solid;border-radius:3px;position:relative;vertical-align:middle}
+.vegdot::after{content:"";position:absolute;inset:2px;border-radius:50%;background:currentColor}
+.vegdot.v{color:#1f9d55}.vegdot.nv{color:#d62f3f}
+.auto{max-width:200px}
+table td{padding:6px 8px;border-bottom:1px solid var(--line)}
+.seg2{display:inline-flex;background:var(--soft);border-radius:12px;padding:3px}.seg2 button{border:0;background:transparent;color:var(--muted);font:600 13px var(--body);padding:7px 12px;border-radius:9px;cursor:pointer}
+.seg2 button.on{background:var(--card);color:var(--brand);box-shadow:var(--shadow)}
+.tcols{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,1fr);gap:12px;overflow-x:auto;padding-bottom:10px;align-items:start;-webkit-overflow-scrolling:touch}
+.tcol{background:var(--soft);border-radius:var(--r);padding:10px;min-height:120px}
+.tcol-h{display:flex;justify-content:space-between;align-items:center;font-family:var(--head);font-weight:700}
+.tcol-h b{background:var(--brand);color:var(--brand-ink);border-radius:999px;padding:1px 9px;font-size:13px}
+.tcard{background:var(--card);border-radius:12px;padding:9px 10px;margin-top:8px;box-shadow:var(--shadow);font-size:13px}
+.tcard.late{border-left:3px solid var(--bad)}.tempty{text-align:center;padding:14px 0}
